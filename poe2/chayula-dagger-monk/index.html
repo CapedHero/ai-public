@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="breach">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -250,14 +250,13 @@
     document.documentElement.dataset.theme = choice.dataset.choice
     for (const button of themes) button.setAttribute('aria-pressed', String(button === choice))
   }
-  useTheme(new URLSearchParams(location.search).get('theme') ?? load('theme'))
+  useTheme(new URLSearchParams(location.search).get('theme'))
   for (const button of themes) {
     button.addEventListener('click', () => {
       const url = new URL(location.href)
       url.searchParams.set('theme', button.dataset.choice)
       history.replaceState(null, '', url)
       useTheme(button.dataset.choice)
-      save('theme', button.dataset.choice)
     })
   }
 
