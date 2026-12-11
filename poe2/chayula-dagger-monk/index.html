@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jin_the_Dreamreaver · Chayula Dagger Monk · Act 1</title>
+  <title>Jin_the_Dreamreaver · Chayula Dagger Monk · Campaign guide</title>
   <style>
     :root {
       color-scheme: dark;
@@ -107,6 +107,11 @@
     #route ol > li { padding: .8rem .7rem; background: var(--panel); border-left: 2px solid var(--line); }
     .rewards label { display: flex; align-items: center; gap: .7rem; min-height: 44px; cursor: pointer; }
     .rewards input { flex: 0 0 auto; width: 1.25rem; height: 1.25rem; accent-color: var(--gold); }
+    .playbook { display: grid; gap: .75rem; }
+    .playbook h3 { margin-bottom: .45rem; }
+    .playbook ul, .playbook ol { padding-left: 1.2rem; }
+    .playbook summary { cursor: pointer; min-height: 44px; padding: .5rem 0; color: var(--link); }
+    .rewards + h3 { margin-top: 1.35rem; }
   </style>
 </head>
 <body>
@@ -114,10 +119,10 @@
   <header>
     <p class="tag">Path of Exile 2 · 1.0 · Conquerors of Wraeclast</p>
     <h1>Jin the Dreamreaver</h1>
-    <p>Act 1 route for CaptainLance9’s Chaos Dagger Master of Shades</p>
+    <p>Act 2 · Chayula Dagger Monk</p>
     <p class="muted">In-game name <code>Jin_the_Dreamreaver</code></p>
     <p><a href="https://mobalytics.gg/poe-2/builds/chaos-dagger-chayula-shade-master" target="_blank" rel="noopener noreferrer">CaptainLance9’s written build</a></p>
-    <div><a class="jump" href="#shadow">Start Act 1</a><a class="jump" href="#vendor">Vendor searches</a></div>
+    <div><a class="jump" href="#act2">Act 2 route</a><a class="jump" href="#combat">Rotation</a><a class="jump" href="#rewards">Rewards</a></div>
   </header>
   <fieldset class="themes">
     <legend>Preview a theme</legend>
@@ -125,17 +130,8 @@
     <button class="theme" type="button" data-choice="ogham" aria-pressed="false">Ogham Iron</button>
     <button class="theme" type="button" data-choice="clearfell" aria-pressed="false">Clearfell Moon</button>
   </fieldset>
-  <nav aria-label="Table of contents">
-    <ol>
-      <li><a href="#progress">Jin’s latest checkpoint</a></li>
-      <li><a href="#shadow">Start with a temporary Shadow</a></li>
-      <li><a href="#monk">Switch to your Monk</a></li>
-      <li><a href="#route">Act 1 route and rewards</a></li>
-      <li><a href="#combat">What to press in combat</a></li>
-      <li><a href="#vendor">Vendor searches and upgrade priorities</a></li>
-      <li><a href="#rewards">Permanent reward checklist</a></li>
-    </ol>
-  </nav>
+
+
 
   <section id="progress">
     <h2>Jin’s latest checkpoint</h2>
@@ -147,6 +143,165 @@
     </div>
   </section>
 
+  <nav aria-label="Table of contents">
+    <ol>
+      <li><a href="#act2">Act 2 route and first trial</a></li>
+      <li><a href="#combat">Packs, rares, and bosses</a></li>
+      <li><a href="#upgrades">Gems, passives, and gear</a></li>
+      <li><a href="#rewards">Permanent reward checklist</a></li>
+      <li><a href="#vendor">Copyable vendor searches</a></li>
+      <li><a href="#route">Act 1 route</a> · <a href="#shadow">Shadow mule</a> · <a href="#monk">Monk setup</a></li>
+    </ol>
+  </nav>
+
+  <section id="act2">
+    <h2>Act 2 route</h2>
+    <div class="playbook">
+      <details class="card" open>
+        <summary><strong>Vastiri Outskirts to the first trial</strong></summary>
+        <ol>
+          <li><strong>Vastiri Outskirts.</strong> Beat Rathbreaker and the pack that follows, then speak to Zarka. She opens the Ardura Caravan and gives you a <strong>level 5 uncut skill gem</strong>.</li>
+          <li><strong>Ardura Caravan → Mawdun Quarry → Mawdun Mine.</strong> Speak to the Hooded One and Asala to open the Desert Map. Kill Rudja in the Mine, free Risu, then talk to Risu and Asala at the lead cart.</li>
+          <li><strong>Halani Gates → Traitor’s Passage.</strong> At the blocked gates, speak to Asala and return to the caravan. Talk to Risu and Asala, then use the Desert Map to enter Traitor’s Passage. Defeat <strong>Balbala</strong> and pick up her <strong>Djinn Barya</strong>.</li>
+          <li><strong>Trial of the Sekhemas.</strong> Take the Barya to the Relic Altar. Equip any Honour Resistance relics you have and favor room choices you can clear without taking unnecessary hits. After Rattlecage, choose <strong>Acolyte of Chayula → Waking Dream</strong>. Activate <a class="gem" href="https://poe2db.tw/us/Into_the_Breach" target="_blank" rel="noopener noreferrer"><img src="./gems/Into_the_Breach.webp" width="24" height="24" alt=""> Into the Breach</a> in the Skills panel and collect Flames as you move.</li>
+        </ol>
+        <p>If the first trial is rough, keep progressing through the act and return with stronger daggers and better defenses.</p>
+      </details>
+      <details class="card">
+        <summary><strong>Halani Gates and the Horn of the Vastiri</strong></summary>
+        <ol>
+          <li><strong>Halani Gates.</strong> Summon Asala and protect her at the levers. Fight Jamanra until he retreats, follow him to the sandstorm, then return to Zarka for a <strong>level 7 uncut skill gem</strong>. Ask Asala about the next three quests.</li>
+          <li><strong>Mastodon Badlands → Bone Pits.</strong> Kill Iktab and Ekbab for the Mastodon Tusks. Pick up the <strong>Sun Clan Relic</strong> for Ancient Vows.</li>
+          <li><strong>Keth → Lost City → Buried Shrines.</strong> Kill Kabala for two weapon-set passive points and look for the <strong>Kabala Clan Relic</strong>. Use the fire offering for a Ruby Ring if you need fire resistance. Fight Azarian away from the corner pots, then collect the Essence of Water.</li>
+          <li><strong>Valley of the Titans → Titan Grotto.</strong> Put both relics in the altar for Ancient Vows. Activate the three Ancient Seals and kill Zalmarath for the Flame Ruby. Hand in the three quest items, then sound the Horn at the Halani Gates to clear the sandstorm.</li>
+        </ol>
+      </details>
+      <details class="card">
+        <summary><strong>Deshar to the end of Act 2</strong></summary>
+        <ol>
+          <li><strong>Deshar.</strong> Pick up the Final Letter from the Fallen Dekhara and return it to Shambrin for two weapon-set passive points.</li>
+          <li><strong>Path of Mourning → Spires of Deshar.</strong> Interact with Sisters of Garukhan for <strong>+10% lightning resistance</strong>. Defeat Tor Gul and speak to Asala to unlock the Dreadnought.</li>
+          <li><strong>Dreadnought.</strong> Fight through to Jamanra. Bring lightning resistance and move into Asala’s protection during the sandstorm. After the fight, speak to Asala and follow the caravan dialogue to the Sandswept Marsh.</li>
+        </ol>
+      </details>
+    </div>
+    <p><a href="https://poe2db.tw/us/Act_2" target="_blank" rel="noopener noreferrer">Act 2 quest and zone reference</a> · <a href="https://mobalytics.gg/poe-2/guides/trial-of-the-sekhemas" target="_blank" rel="noopener noreferrer">Trial and Honour guide</a></p>
+  </section>
+
+  <section id="combat">
+    <h2>What to press in combat</h2>
+    <div class="playbook">
+      <article class="card">
+        <h3>Normal packs</h3>
+        <p><a class="gem" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener noreferrer"><img src="./gems/Shroud.webp" width="24" height="24" alt=""> Shroud</a> → <a class="gem" href="https://poe2db.tw/us/Blade_of_Night" target="_blank" rel="noopener noreferrer"><img src="./gems/Blade_of_Night.webp" width="24" height="24" alt=""> Blade of Night</a>. Aim through the middle of the pack for the wide ambush. A kill can refresh Shroud when it has no uses left and you’re out of stealth.</p>
+      </article>
+      <article class="card">
+        <h3>Tough packs</h3>
+        <p><a class="gem" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener noreferrer"><img src="./gems/Shroud.webp" width="24" height="24" alt=""> Shroud</a> → <a class="gem" href="https://poe2db.tw/us/Ethereal_Knives" target="_blank" rel="noopener noreferrer"><img src="./gems/Ethereal_Knives.webp" width="24" height="24" alt=""> Ethereal Knives</a> once → <a class="gem" href="https://poe2db.tw/us/Blade_of_Night" target="_blank" rel="noopener noreferrer"><img src="./gems/Blade_of_Night.webp" width="24" height="24" alt=""> Blade of Night</a>. The stealth knives load Impales and leave you in stealth for the Blade ambush.</p>
+      </article>
+      <article class="card">
+        <h3>Bosses and tough rares</h3>
+        <p><a class="gem" href="https://poe2db.tw/us/Blade_of_Night" target="_blank" rel="noopener noreferrer"><img src="./gems/Blade_of_Night.webp" width="24" height="24" alt=""> Blade of Night</a> once → <a class="gem" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener noreferrer"><img src="./gems/Shroud.webp" width="24" height="24" alt=""> Shroud</a> a short distance away → <a class="gem" href="https://poe2db.tw/us/Ethereal_Knives" target="_blank" rel="noopener noreferrer"><img src="./gems/Ethereal_Knives.webp" width="24" height="24" alt=""> Ethereal Knives</a> once or twice → <a class="gem" href="https://poe2db.tw/us/Viper_Strike" target="_blank" rel="noopener noreferrer"><img src="./gems/Viper_Strike.webp" width="24" height="24" alt=""> Viper Strike</a> or <a class="gem" href="https://poe2db.tw/us/Shadow_Assault" target="_blank" rel="noopener noreferrer"><img src="./gems/Shadow_Assault.webp" width="24" height="24" alt=""> Shadow Assault</a> back in. Use one knife throw if the boss gives you a short opening.</p>
+        <p><strong>Watch the backflip.</strong> It tells you you used the regular knives. The stealth version keeps Jin in place, loads Spectral Impales, and deals no direct hit damage.</p>
+        <p><strong>Viper Strike is the poison option.</strong> Shadow Assault is the alternative: its stealth attack goes straight to the final strike and creates a Shade. Compare them on the same kind of rare with the same daggers. Keep the one that kills faster in the openings you actually get.</p>
+      </article>
+    </div>
+    <p><a href="https://mobalytics.gg/poe-2/builds/chaos-dagger-chayula-shade-master" target="_blank" rel="noopener noreferrer">CaptainLance’s rotation</a> · <a href="https://mobalytics.gg/poe-2/profile/guythatdies/builds/shadow-campaign-daggers" target="_blank" rel="noopener noreferrer">Extra knife throw for tougher packs</a></p>
+  </section>
+
+  <section id="upgrades">
+    <h2>Gems, passives, and gear</h2>
+    <div class="playbook">
+      <article class="card">
+        <h3>How to spend the next skill gem</h3>
+        <ul>
+          <li><strong>Zarka’s level 5 gem:</strong> If you already cut <a class="gem" href="https://poe2db.tw/us/Shadow_Assault" target="_blank" rel="noopener noreferrer"><img src="./gems/Shadow_Assault.webp" width="24" height="24" alt=""> Shadow Assault</a> and your <a class="gem" href="https://poe2db.tw/us/Blade_of_Night" target="_blank" rel="noopener noreferrer"><img src="./gems/Blade_of_Night.webp" width="24" height="24" alt=""> Blade of Night</a> is below level 5, upgrade Blade. If you haven’t tried Assault yet, use it for the boss-skill test.</li>
+          <li><strong>Zarka’s level 7 gem after the first Jamanra encounter:</strong> Use it on your main bottleneck. Upgrade Blade for slow packs, or upgrade the boss attack you’ve settled on if single-target damage is holding you back. Check the higher gem’s level and attribute requirements first.</li>
+          <li><strong>Support links:</strong> <a class="gem" href="https://poe2db.tw/us/Blade_of_Night" target="_blank" rel="noopener noreferrer"><img src="./gems/Blade_of_Night.webp" width="24" height="24" alt=""> Blade of Night</a> + <a class="gem" href="https://poe2db.tw/us/Magnified_Area_I" target="_blank" rel="noopener noreferrer"><img src="./gems/Magnified_Area_I.webp" width="24" height="24" alt=""> Magnified Area I</a> + <a class="gem" href="https://poe2db.tw/us/Lightning_Attunement" target="_blank" rel="noopener noreferrer"><img src="./gems/Lightning_Attunement.webp" width="24" height="24" alt=""> Lightning Attunement</a> for clear. <a class="gem" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener noreferrer"><img src="./gems/Shroud.webp" width="24" height="24" alt=""> Shroud</a> + <a class="gem" href="https://poe2db.tw/us/Conceal" target="_blank" rel="noopener noreferrer"><img src="./gems/Conceal.webp" width="24" height="24" alt=""> Conceal</a>. <a class="gem" href="https://poe2db.tw/us/Ethereal_Knives" target="_blank" rel="noopener noreferrer"><img src="./gems/Ethereal_Knives.webp" width="24" height="24" alt=""> Ethereal Knives</a> + <a class="gem" href="https://poe2db.tw/us/Retreat_I" target="_blank" rel="noopener noreferrer"><img src="./gems/Retreat_I.webp" width="24" height="24" alt=""> Retreat I</a> or <a class="gem" href="https://poe2db.tw/us/Rapid_Attacks_I" target="_blank" rel="noopener noreferrer"><img src="./gems/Rapid_Attacks_I.webp" width="24" height="24" alt=""> Rapid Attacks I</a>. Try <a class="gem" href="https://poe2db.tw/us/Crescendo_I" target="_blank" rel="noopener noreferrer"><img src="./gems/Crescendo_I.webp" width="24" height="24" alt=""> Crescendo I</a> with Shadow Assault when you have a spare support.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Passive targets from the Monk start</h3>
+        <ol>
+          <li><strong>Flow Like Water</strong> through the four Attack Damage nodes. Five total points. The notable gives 8% skill speed and +5 Dexterity and Intelligence.</li>
+          <li><strong>Flow State</strong> through the adjacent Skill Speed node. Two more points for 8% skill speed across the pair and mana regeneration.</li>
+          <li><strong>Crashing Wave</strong> through the Critical Damage node off Flow Like Water. Two more points for 35% increased damage for 8 seconds after a crit.</li>
+        </ol>
+        <p>These are verified connections in the 1.0 tree. Use them as targets from the nodes you already have. For your first Ascendancy, take <strong>Waking Dream</strong>. The all-purple Flames come from <strong>Lucid Dreaming → Choice of Power</strong> on CaptainLance’s second trial.</p>
+        <p><a href="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/bdce84afd83e0f3d88dfa2f64c3bc3fca13c0c90/src/TreeData/1_0/tree.lua" target="_blank" rel="noopener noreferrer">1.0 passive-tree data</a></p>
+      </article>
+      <article class="card">
+        <h3>What to check in town</h3>
+        <ul>
+          <li><strong>Daggers:</strong> Compare both slots with a <strong>Skinning Knife</strong> at level 16 (21 Dex, 16 Int). Flat physical and increased physical are priorities if Viper Strike handles bosses. Check <strong>Moon Dagger</strong> at level 20 (25 Dex, 19 Int) if you’re using lots of ambushes. Compare the whole weapon and keep a well-rolled older dagger if it wins.</li>
+          <li><strong>Survival:</strong> Look for life and resistances. Fire resistance helps against Rudja and Azarian. Lightning resistance matters for Jamanra. Upgrade your life flask if it can no longer recover enough in a boss opening.</li>
+        </ul>
+        <p><a href="https://poe2db.tw/us/Daggers" target="_blank" rel="noopener noreferrer">Dagger bases and requirements</a> · <a href="https://poe2db.tw/us/Poison" target="_blank" rel="noopener noreferrer">Poison mechanics</a></p>
+      </article>
+    </div>
+  </section>
+  <section id="vendor">
+    <h2>Vendor searches</h2>
+    <p>Paste into the vendor’s search box to highlight candidates. Check the equip requirements and compare the actual item before buying.</p>
+    <div class="regex-grid">
+      <article class="card">
+        <h3>Boots with movement speed</h3>
+        <p>Check in town when you’re still wearing slow boots.</p>
+        <code class="regex">"movement speed" boots</code>
+        <button type="button" class="copy">Copy boots search</button>
+        <p class="copy-status" role="status"></p>
+      </article>
+      <article class="card">
+        <h3>Daggers with damage rolls</h3>
+        <p>Find flat physical or elemental damage and increased physical damage. Compare the damage ranges and attack speed against the dagger you’d replace.</p>
+        <code class="regex">dagger "adds \d+ to \d+ (ph|co|fi|li)|increased physical damage"</code>
+        <button type="button" class="copy">Copy dagger search</button>
+        <p class="copy-status" role="status"></p>
+      </article>
+      <article class="card">
+        <h3>Life or cold resistance</h3>
+        <p>Use this when you’re dying before Geonor. Check whether the candidate improves the slot you’d replace.</p>
+        <code class="regex">"to maximum life|to cold resistance"</code>
+        <button type="button" class="copy">Copy defence search</button>
+        <p class="copy-status" role="status"></p>
+      </article>
+      <article class="card">
+        <h3>Fire or lightning resistance</h3>
+        <p>Check fire resistance before Rudja or Azarian, and lightning resistance before Jamanra.</p>
+        <code class="regex">"to (fire|lightning) resistance"</code>
+        <button type="button" class="copy">Copy Act 2 resistance search</button>
+        <p class="copy-status" role="status"></p>
+      </article>
+      <article class="card">
+        <h3>CaptainLance’s all-purpose search</h3>
+        <p>Find common equipment with flat damage, increased physical damage, movement speed, or a modifier that mentions skills.</p>
+        <code class="regex">"adds \d+ to \d+ (ph|co|fi|li)|% increased physical|ent sp|ee sk" "dagger|helmet|body armour|gloves|boots|ring|amulet"</code>
+        <button type="button" class="copy">Copy CaptainLance’s search</button>
+        <p class="copy-status" role="status"></p>
+      </article>
+    </div>
+    <p><a href="https://poe2regex.app/vendor" target="_blank" rel="noopener noreferrer">Vendor regex builder</a> · <a href="https://mobalytics.gg/poe-2/guides/regex" target="_blank" rel="noopener noreferrer">PoE 2 search syntax</a></p>
+  </section>
+  <section id="rewards">
+    <h2>Permanent reward checklist</h2>
+    <p>Tick each reward after claiming it on Jin. Your checks stay in this browser.</p>
+    <h3>Act 2</h3>
+    <div class="rewards card">
+      <label><input id="sekhemas-first" type="checkbox"> Trial of the Sekhemas · Waking Dream</label>
+      <label><input id="kabala" type="checkbox"> Kabala · +2 weapon-set passive points</label>
+      <label><input id="ancient-vows" type="checkbox"> Ancient Vows · Relic Altar in the Valley of the Titans</label>
+      <label><input id="final-letter" type="checkbox"> Final Letter · +2 weapon-set passive points</label>
+      <label><input id="sisters" type="checkbox"> Sisters of Garukhan · +10% lightning resistance</label>
+    </div>
+    <h3>Act 1 catch-up</h3>
+    <div class="rewards card">
+      <label><input id="beira" type="checkbox"> Beira · +10% cold resistance</label>
+      <label><input id="crowbell" type="checkbox"> Crowbell · +2 weapon-set passive points</label>
+      <label><input id="freythorn" type="checkbox"> King in the Mists · +30 Spirit</label>
+      <label><input id="lute" type="checkbox"> Una’s Lute · +2 weapon-set passive points</label>
+      <label><input id="candlemass" type="checkbox"> Candlemass · +20 maximum life</label>
+    </div>
+  </section>
   <section id="shadow">
     <h2>Start with a temporary Shadow</h2>
     <div class="card">
@@ -189,62 +344,7 @@
     <p><a href="https://poe2source.com/poe2/1" target="_blank" rel="noopener noreferrer">Act 1 zone and quest walkthrough</a> · <a href="https://poe2db.tw/us/Act_1" target="_blank" rel="noopener noreferrer">Act 1 quest reference</a></p>
   </section>
 
-  <section id="combat">
-    <h2>What to press in combat</h2>
-    <ul>
-      <li><strong>Early packs:</strong> <a class="gem" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener noreferrer"><img src="./gems/Shroud.webp" width="24" height="24" alt=""> Shroud</a> into range, then <a class="gem" href="https://poe2db.tw/us/Viper_Strike" target="_blank" rel="noopener noreferrer"><img src="./gems/Viper_Strike.webp" width="24" height="24" alt=""> Viper Strike</a> from stealth. After you get <a class="gem" href="https://poe2db.tw/us/Blade_of_Night" target="_blank" rel="noopener noreferrer"><img src="./gems/Blade_of_Night.webp" width="24" height="24" alt=""> Blade of Night</a>, use it after <a class="gem" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener noreferrer"><img src="./gems/Shroud.webp" width="24" height="24" alt=""> Shroud</a> to hit packs. A kill refreshes <a class="gem" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener noreferrer"><img src="./gems/Shroud.webp" width="24" height="24" alt=""> Shroud</a> when it has no uses left and you’re out of stealth.</li>
-      <li><strong>Early bosses:</strong> <a class="gem" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener noreferrer"><img src="./gems/Shroud.webp" width="24" height="24" alt=""> Shroud</a> away to make space, throw <a class="gem" href="https://poe2db.tw/us/Ethereal_Knives" target="_blank" rel="noopener noreferrer"><img src="./gems/Ethereal_Knives.webp" width="24" height="24" alt=""> Ethereal Knives</a> once or twice to apply Impales, then dash back in with <a class="gem" href="https://poe2db.tw/us/Viper_Strike" target="_blank" rel="noopener noreferrer"><img src="./gems/Viper_Strike.webp" width="24" height="24" alt=""> Viper Strike</a>. Keep striking while <a class="gem" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener noreferrer"><img src="./gems/Shroud.webp" width="24" height="24" alt=""> Shroud</a> recharges.</li>
-      <li><strong>Bosses after unlocking <a class="gem" href="https://poe2db.tw/us/Blade_of_Night" target="_blank" rel="noopener noreferrer"><img src="./gems/Blade_of_Night.webp" width="24" height="24" alt=""> Blade of Night</a>:</strong> Open with <a class="gem" href="https://poe2db.tw/us/Blade_of_Night" target="_blank" rel="noopener noreferrer"><img src="./gems/Blade_of_Night.webp" width="24" height="24" alt=""> Blade of Night</a>, then do the same <a class="gem" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener noreferrer"><img src="./gems/Shroud.webp" width="24" height="24" alt=""> Shroud</a> → <a class="gem" href="https://poe2db.tw/us/Ethereal_Knives" target="_blank" rel="noopener noreferrer"><img src="./gems/Ethereal_Knives.webp" width="24" height="24" alt=""> Ethereal Knives</a> → <a class="gem" href="https://poe2db.tw/us/Viper_Strike" target="_blank" rel="noopener noreferrer"><img src="./gems/Viper_Strike.webp" width="24" height="24" alt=""> Viper Strike</a> sequence.</li>
-    </ul>
-    <p>While levelling, check drops and Renly for daggers with stronger damage and boots with movement speed.</p>
-  </section>
 
-  <section id="vendor">
-    <h2>Vendor searches</h2>
-    <p>Paste into the vendor’s search box to highlight candidates. Check the equip requirements and compare the actual item before buying.</p>
-    <div class="regex-grid">
-      <article class="card">
-        <h3>Boots with movement speed</h3>
-        <p>Check in town when you’re still wearing slow boots.</p>
-        <code class="regex">"movement speed" boots</code>
-        <button type="button" class="copy">Copy boots search</button>
-        <p class="copy-status" role="status"></p>
-      </article>
-      <article class="card">
-        <h3>Daggers with damage rolls</h3>
-        <p>Find flat physical or elemental damage and increased physical damage. Compare the damage ranges and attack speed against the dagger you’d replace.</p>
-        <code class="regex">dagger "adds \d+ to \d+ (ph|co|fi|li)|increased physical damage"</code>
-        <button type="button" class="copy">Copy dagger search</button>
-        <p class="copy-status" role="status"></p>
-      </article>
-      <article class="card">
-        <h3>Life or cold resistance</h3>
-        <p>Use this when you’re dying before Geonor. Check whether the candidate improves the slot you’d replace.</p>
-        <code class="regex">"to maximum life|to cold resistance"</code>
-        <button type="button" class="copy">Copy defence search</button>
-        <p class="copy-status" role="status"></p>
-      </article>
-      <article class="card">
-        <h3>CaptainLance’s all-purpose search</h3>
-        <p>Find common equipment with flat damage, increased physical damage, movement speed, or a modifier that mentions skills.</p>
-        <code class="regex">"adds \d+ to \d+ (ph|co|fi|li)|% increased physical|ent sp|ee sk" "dagger|helmet|body armour|gloves|boots|ring|amulet"</code>
-        <button type="button" class="copy">Copy CaptainLance’s search</button>
-        <p class="copy-status" role="status"></p>
-      </article>
-    </div>
-    <p><a href="https://poe2regex.app/vendor" target="_blank" rel="noopener noreferrer">Vendor regex builder</a> · <a href="https://mobalytics.gg/poe-2/guides/regex" target="_blank" rel="noopener noreferrer">PoE 2 search syntax</a></p>
-  </section>
-  <section id="rewards">
-    <h2>Permanent reward checklist</h2>
-    <p>Tick these after claiming the reward on the Monk. Your checks stay in this browser.</p>
-    <div class="rewards card">
-      <label><input id="beira" type="checkbox"> Beira · +10% cold resistance</label>
-      <label><input id="crowbell" type="checkbox"> Crowbell · +2 weapon-set passive points</label>
-      <label><input id="freythorn" type="checkbox"> King in the Mists · +30 Spirit</label>
-      <label><input id="lute" type="checkbox"> Una’s Lute · +2 weapon-set passive points</label>
-      <label><input id="candlemass" type="checkbox"> Candlemass · +20 maximum life</label>
-    </div>
-  </section>
   <footer>
     <a href="https://www.youtube.com/watch?v=cNLK7pp0rLU" target="_blank" rel="noopener noreferrer">CaptainLance9’s dagger and Shade walkthrough</a> ·
     <a href="https://pathofexile2.com/community/post/683" target="_blank" rel="noopener noreferrer">GGG’s 1.0.0 patch notes</a>
