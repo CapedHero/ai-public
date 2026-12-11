@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Act 1 · Chayula Chaos Dagger Monk</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ground: #111615;
+      --panel: #1b2420;
+      --line: #394940;
+      --text: #f0eee3;
+      --muted: #becac1;
+      --gold: #f1ca82;
+      --link: #b7dfb9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(ellipse at 86% 0, #26382c 0, transparent 33rem), var(--ground);
+      color: var(--text);
+      font: 1rem/1.6 system-ui, sans-serif;
+    }
+    main { max-width: 62rem; margin: auto; padding: 2rem clamp(1rem, 5vw, 3rem) 4rem; }
+    header { padding: clamp(1rem, 5vw, 3rem) 0 1.8rem; }
+    h1, h2 { font-family: Georgia, serif; font-weight: normal; line-height: 1.08; margin: 0 0 .65rem; }
+    h1 { font-size: clamp(3rem, 9vw, 6rem); letter-spacing: -.05em; }
+    h2 { font-size: clamp(1.7rem, 4vw, 2.45rem); }
+    p { margin: .55rem 0 1rem; }
+    a { color: var(--link); text-underline-offset: .2em; }
+    .gem { display: inline-block; white-space: nowrap; }
+    .gem img { object-fit: contain; vertical-align: middle; }
+    a:focus-visible { outline: 2px solid var(--gold); outline-offset: .2rem; }
+    nav, section { border-top: 1px solid var(--line); padding: 1.5rem 0; scroll-margin-top: 1rem; }
+    ol { padding-left: 1.35rem; margin: .4rem 0; }
+    li { padding-left: .2rem; margin: .3rem 0; }
+    .tag { color: var(--gold); font-weight: 700; }
+    .muted { color: var(--muted); }
+    .card { padding: 1rem; background: var(--panel); border: 1px solid var(--line); border-radius: .65rem; }
+    .card p:last-child { margin-bottom: 0; }
+    footer { border-top: 1px solid var(--line); padding-top: 1rem; color: var(--muted); }
+    :root {
+      --ground: #130e1a; --panel: #22182d; --line: #604b72;
+      --text: #f5eef7; --muted: #d3c4db; --gold: #edb3ff;
+      --link: #efc8ff; --glow: #5f347e; --light: #d98bff38;
+    }
+    :root[data-theme="ogham"] {
+      --ground: #17110e; --panel: #281a16; --line: #794c38;
+      --text: #fff1e0; --muted: #dbc0ac; --gold: #ffb078;
+      --link: #ffd2ad; --glow: #843c25; --light: #f5946038;
+    }
+    :root[data-theme="clearfell"] {
+      --ground: #0e1714; --panel: #17241d; --line: #4c6858;
+      --text: #edf5e6; --muted: #c2d2c2; --gold: #b7deaa;
+      --link: #d7f5cb; --glow: #365845; --light: #acdeb934;
+    }
+    body { background: var(--ground); }
+    main { max-width: 56rem; padding-top: 1rem; }
+    header {
+      display: grid; align-content: end; isolation: isolate; position: relative; overflow: hidden;
+      padding: clamp(1rem, 5vw, 3rem); min-height: 23rem; border: 1px solid var(--line);
+      background: linear-gradient(0deg, var(--ground) 5%, transparent),
+        radial-gradient(ellipse at 82% 17%, var(--glow), var(--ground) 75%);
+    }
+    header::before, header::after { content: ""; position: absolute; z-index: -1; pointer-events: none; }
+    header::before {
+      inset: -11rem -6rem auto auto; width: 36rem; aspect-ratio: 1; border-radius: 50%;
+      background: repeating-radial-gradient(circle, transparent 0 2rem, var(--light) 2.08rem 2.2rem, transparent 2.3rem 3.2rem);
+      mask-image: radial-gradient(circle, transparent 20%, black 47%, transparent 70%);
+    }
+    header::after {
+      top: 3rem; right: clamp(2rem, 11vw, 8rem); width: 5rem; aspect-ratio: 1; transform: rotate(45deg);
+      border: 1px solid var(--light); box-shadow: inset 0 0 2rem var(--glow), 0 0 2.5rem var(--glow);
+    }
+    [data-theme="ogham"] header::before {
+      inset: 0 0 auto auto; width: min(100%, 34rem); height: 100%; border-radius: 0;
+      background: repeating-linear-gradient(90deg, transparent 0 11%, var(--light) 11.1% 11.5%, transparent 12% 16%);
+      mask-image: linear-gradient(black, transparent 85%);
+    }
+    [data-theme="ogham"] header::after { top: 2rem; aspect-ratio: 2 / 3; transform: none; border-radius: 50% 50% 0 0; }
+    [data-theme="clearfell"] header::before {
+      inset: 0 0 auto auto; width: 100%; height: 100%; border-radius: 0;
+      background: repeating-linear-gradient(118deg, transparent 0 6%, var(--light) 6.1% 6.35%, transparent 6.5% 13%);
+      mask-image: linear-gradient(black, transparent 77%);
+    }
+    [data-theme="clearfell"] header::after {
+      transform: none; border-radius: 50%;
+      background: radial-gradient(circle at 65% 35%, var(--gold), var(--glow) 39%, transparent 72%);
+    }
+    h1 { max-width: 12ch; font-size: clamp(2.65rem, 8.5vw, 6rem); }
+    h3 { font-family: Georgia, serif; margin: 0 0 .45rem; }
+    :focus-visible { outline: 2px solid var(--gold); outline-offset: .2rem; }
+    .themes { display: grid; grid-template-columns: repeat(3, 1fr); gap: .45rem; margin: 0; padding: .8rem 0; border: 0; }
+    .themes legend { padding: 0; margin-top: .75rem; color: var(--muted); font-size: .88rem; }
+    .theme, .copy, .jump {
+      min-height: 44px; padding: .45rem .7rem; background: var(--panel); border: 1px solid var(--line);
+      border-radius: .4rem; color: var(--text); font: inherit; cursor: pointer;
+    }
+    .theme { font-size: .88rem; }
+    .theme[aria-pressed="true"] { border-color: var(--gold); color: var(--gold); }
+    .jump { display: inline-flex; align-items: center; margin: 0 .35rem .35rem 0; }
+    .regex-grid, .rewards { display: grid; gap: .7rem; }
+    .regex { display: block; padding: .65rem; color: var(--link); background: var(--ground); overflow-wrap: anywhere; white-space: pre-wrap; user-select: all; }
+    .copy { margin-top: .65rem; }
+    .copy-status { margin: .35rem 0 0; min-height: 1.65rem; }
+    #route ol > li { padding: .8rem .7rem; background: var(--panel); border-left: 2px solid var(--line); }
+    .rewards label { display: flex; align-items: center; gap: .7rem; min-height: 44px; cursor: pointer; }
+    .rewards input { flex: 0 0 auto; width: 1.25rem; height: 1.25rem; accent-color: var(--gold); }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="tag">Path of Exile 2 · 1.0 · Conquerors of Wraeclast</p>
+    <h1>Chayula Dagger Monk</h1>
+    <p>Act 1 route for CaptainLance9’s Chaos Dagger Master of Shades</p>
+    <p class="muted">Character name pending</p>
+    <p><a href="https://mobalytics.gg/poe-2/builds/chaos-dagger-chayula-shade-master" target="_blank" rel="noopener noreferrer">CaptainLance9’s written build</a></p>
+    <div><a class="jump" href="#shadow">Start Act 1</a><a class="jump" href="#vendor">Vendor searches</a></div>
+  </header>
+  <fieldset class="themes">
+    <legend>Preview a theme</legend>
+    <button class="theme" type="button" data-choice="breach" aria-pressed="true">Breach Eclipse</button>
+    <button class="theme" type="button" data-choice="ogham" aria-pressed="false">Ogham Iron</button>
+    <button class="theme" type="button" data-choice="clearfell" aria-pressed="false">Clearfell Moon</button>
+  </fieldset>
+  <nav aria-label="Table of contents">
+    <ol>
+      <li><a href="#shadow">Start with a temporary Shadow</a></li>
+      <li><a href="#monk">Switch to your Monk</a></li>
+      <li><a href="#route">Act 1 route and rewards</a></li>
+      <li><a href="#combat">What to press in combat</a></li>
+      <li><a href="#vendor">Vendor searches and upgrade priorities</a></li>
+      <li><a href="#rewards">Permanent reward checklist</a></li>
+    </ol>
+  </nav>
+
+  <section id="shadow">
+    <h2>Start with a temporary Shadow</h2>
+    <div class="card">
+      <p><strong>A mule is a temporary character that collects items for your main character.</strong> Create a Shadow first. It brings two daggers and two gems to the shared stash in town. Your Monk picks them up after its own tutorial.</p>
+    </div>
+    <ol>
+      <li><strong>Create a Shadow</strong> in the same league and mode you’ll use for the Monk. Give the Shadow a throwaway name so your real name is available for the Monk.</li>
+      <li><strong>Pick up the first dagger in the Riverbank.</strong> Keep it in your inventory. Leave your weapon slots empty until you have the second dagger.</li>
+      <li><strong>Open the pause menu and select “Respawn at Checkpoint.”</strong> Return to the first weapon pickup and pick up the second dagger. You can equip both once you have them. If the second dagger doesn’t appear, continue with one and look for another usable dagger at a vendor or as a drop.</li>
+      <li><strong>Open the next tutorial chest for <a class="gem" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener noreferrer"><img src="./gems/Shroud.webp" width="24" height="24" alt=""> Shroud</a>.</strong> Continue through the Riverbank, kill the Bloated Miller, and enter Clearfell Encampment.</li>
+      <li><strong>Claim the first Uncut Skill Gem from Renly in town.</strong> Use it to make <a class="gem" href="https://poe2db.tw/us/Viper_Strike" target="_blank" rel="noopener noreferrer"><img src="./gems/Viper_Strike.webp" width="24" height="24" alt=""> Viper Strike</a> on the Shadow first. The uncut quest gem can't go into the stash. Open the stash chest and put in <strong>both daggers, <a class="gem" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener noreferrer"><img src="./gems/Shroud.webp" width="24" height="24" alt=""> Shroud</a>, and <a class="gem" href="https://poe2db.tw/us/Viper_Strike" target="_blank" rel="noopener noreferrer"><img src="./gems/Viper_Strike.webp" width="24" height="24" alt=""> Viper Strike</a></strong>. If you equipped or slotted any of them, move them back to inventory first.</li>
+    </ol>
+    <p><a href="https://mobalytics.gg/poe-2/profile/guythatdies/builds/shadow-campaign-daggers" target="_blank" rel="noopener noreferrer">Shadow tutorial and second-dagger clip</a></p>
+  </section>
+
+  <section id="monk">
+    <h2>Switch to your Monk</h2>
+    <ol>
+      <li><strong>Go back to character selection and create your Monk</strong> in the same league and mode. Play through the Riverbank with the Monk’s starter weapon and kill the Bloated Miller.</li>
+      <li><strong>Open the stash in Clearfell Encampment.</strong> Take out the daggers and both gems. Equip one dagger in each hand and put <a class="gem" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener noreferrer"><img src="./gems/Shroud.webp" width="24" height="24" alt=""> Shroud</a> and <a class="gem" href="https://poe2db.tw/us/Viper_Strike" target="_blank" rel="noopener noreferrer"><img src="./gems/Viper_Strike.webp" width="24" height="24" alt=""> Viper Strike</a> on your skill bar.</li>
+      <li><strong>Use this Monk’s Renly reward for <a class="gem" href="https://poe2db.tw/us/Ethereal_Knives" target="_blank" rel="noopener noreferrer"><img src="./gems/Ethereal_Knives.webp" width="24" height="24" alt=""> Ethereal Knives</a>.</strong> Add it to the bar. You now have the three skills for the opening zones.</li>
+    </ol>
+  </section>
+
+  <section id="route">
+    <h2>Act 1 route and rewards</h2>
+    <ol>
+      <li><strong>Clearfell → Mud Burrow.</strong> Kill Beira and use her reward for <strong>+10% cold resistance</strong>. Kill the Devourer and use the level 2 gem to upgrade <a class="gem" href="https://poe2db.tw/us/Viper_Strike" target="_blank" rel="noopener noreferrer"><img src="./gems/Viper_Strike.webp" width="24" height="24" alt=""> Viper Strike</a>. Talk to Renly for the support reward and use <strong><a class="gem" href="https://poe2db.tw/us/Lightning_Attunement" target="_blank" rel="noopener noreferrer"><img src="./gems/Lightning_Attunement.webp" width="24" height="24" alt=""> Lightning Attunement</a></strong> on <a class="gem" href="https://poe2db.tw/us/Viper_Strike" target="_blank" rel="noopener noreferrer"><img src="./gems/Viper_Strike.webp" width="24" height="24" alt=""> Viper Strike</a>.</li>
+      <li><strong>Grelwood → Red Vale.</strong> Find Una. In the Grelwood, consider <strong><a class="gem" href="https://poe2db.tw/us/Innervate" target="_blank" rel="noopener noreferrer"><img src="./gems/Innervate.webp" width="24" height="24" alt=""> Innervate</a></strong> from the hut encounter’s support gem if you’re shocking reliably. In the Red Vale, activate the three rust obelisks and kill the Rust King. Use the level 3 gem for <strong><a class="gem" href="https://poe2db.tw/us/Blade_of_Night" target="_blank" rel="noopener noreferrer"><img src="./gems/Blade_of_Night.webp" width="24" height="24" alt=""> Blade of Night</a></strong>. Take Renly’s Runed Spikes back to the Grelwood and free the Hooded One to open the route through Grim Tangle.</li>
+      <li><strong>Grim Tangle → Cemetery of the Eternals.</strong> Kill the Rotten Druid for <strong><a class="gem" href="https://poe2db.tw/us/Conceal" target="_blank" rel="noopener noreferrer"><img src="./gems/Conceal.webp" width="24" height="24" alt=""> Conceal</a></strong> on <a class="gem" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener noreferrer"><img src="./gems/Shroud.webp" width="24" height="24" alt=""> Shroud</a>. In the cemetery, clear the Mausoleum of the Praetor and Tomb of the Consort, open the memorial gate, then defeat Lachlann. Check both tombs for support gems. CaptainLance recommends <strong><a class="gem" href="https://poe2db.tw/us/Magnified_Area_I" target="_blank" rel="noopener noreferrer"><img src="./gems/Magnified_Area_I.webp" width="24" height="24" alt=""> Magnified Area I</a></strong> and <strong><a class="gem" href="https://poe2db.tw/us/Lightning_Attunement" target="_blank" rel="noopener noreferrer"><img src="./gems/Lightning_Attunement.webp" width="24" height="24" alt=""> Lightning Attunement</a></strong> for <a class="gem" href="https://poe2db.tw/us/Blade_of_Night" target="_blank" rel="noopener noreferrer"><img src="./gems/Blade_of_Night.webp" width="24" height="24" alt=""> Blade of Night</a>. Give <a class="gem" href="https://poe2db.tw/us/Blade_of_Night" target="_blank" rel="noopener noreferrer"><img src="./gems/Blade_of_Night.webp" width="24" height="24" alt=""> Blade of Night</a> the lightning support when it becomes your main clearing skill.</li>
+      <li><strong>Hunting Grounds → Freythorn.</strong> Kill Crowbell and use its book for <strong>+2 weapon-set passive points</strong>. Put <strong><a class="gem" href="https://poe2db.tw/us/Retreat_I" target="_blank" rel="noopener noreferrer"><img src="./gems/Retreat_I.webp" width="24" height="24" alt=""> Retreat I</a></strong> on <a class="gem" href="https://poe2db.tw/us/Ethereal_Knives" target="_blank" rel="noopener noreferrer"><img src="./gems/Ethereal_Knives.webp" width="24" height="24" alt=""> Ethereal Knives</a> if you pick up the optional support gem while exploring. In Freythorn, clear the small Ritual Altars, kill the King in the Mists, and use the reward for <strong>+30 Spirit</strong>. CaptainLance suggests <strong><a class="gem" href="https://poe2db.tw/us/Jagged_Edge" target="_blank" rel="noopener noreferrer"><img src="./gems/Jagged_Edge.webp" width="24" height="24" alt=""> Jagged Edge</a></strong> with <strong><a class="gem" href="https://poe2db.tw/us/Prolonged_Duration_I" target="_blank" rel="noopener noreferrer"><img src="./gems/Prolonged_Duration_I.webp" width="24" height="24" alt=""> Prolonged Duration I</a></strong> if you have the support.</li>
+      <li><strong>Ogham Farmlands → Ogham Village.</strong> Bring <strong>Una’s Lute</strong> back to Una for another <strong>+2 weapon-set passive points</strong>. In the village, look for Renly’s Smithing Tools, kill the Executioner, and free Leitis.</li>
+      <li><strong>Manor Ramparts → Ogham Manor.</strong> Look for the hanging body and pull its rope for a support gem. CaptainLance suggests <strong><a class="gem" href="https://poe2db.tw/us/Rapid_Attacks_I" target="_blank" rel="noopener noreferrer"><img src="./gems/Rapid_Attacks_I.webp" width="24" height="24" alt=""> Rapid Attacks I</a></strong> on <a class="gem" href="https://poe2db.tw/us/Ethereal_Knives" target="_blank" rel="noopener noreferrer"><img src="./gems/Ethereal_Knives.webp" width="24" height="24" alt=""> Ethereal Knives</a>. On the first floor of the manor, defeat Candlemass and use the reward for <strong>+20 maximum life</strong>. Then kill Count Geonor and speak to the Hooded One in town to continue to Act 2.</li>
+    </ol>
+    <p>Upgrade <a class="gem" href="https://poe2db.tw/us/Viper_Strike" target="_blank" rel="noopener noreferrer"><img src="./gems/Viper_Strike.webp" width="24" height="24" alt=""> Viper Strike</a>, <a class="gem" href="https://poe2db.tw/us/Blade_of_Night" target="_blank" rel="noopener noreferrer"><img src="./gems/Blade_of_Night.webp" width="24" height="24" alt=""> Blade of Night</a>, and <a class="gem" href="https://poe2db.tw/us/Ethereal_Knives" target="_blank" rel="noopener noreferrer"><img src="./gems/Ethereal_Knives.webp" width="24" height="24" alt=""> Ethereal Knives</a> as higher-level gems drop. If you get a level 5 skill gem and meet the requirements, try <strong><a class="gem" href="https://poe2db.tw/us/Shadow_Assault" target="_blank" rel="noopener noreferrer"><img src="./gems/Shadow_Assault.webp" width="24" height="24" alt=""> Shadow Assault</a></strong> for single-target damage and keep <a class="gem" href="https://poe2db.tw/us/Viper_Strike" target="_blank" rel="noopener noreferrer"><img src="./gems/Viper_Strike.webp" width="24" height="24" alt=""> Viper Strike</a> available while you compare.</p>
+    <p><a href="https://poe2source.com/poe2/1" target="_blank" rel="noopener noreferrer">Act 1 zone and quest walkthrough</a> · <a href="https://poe2db.tw/us/Act_1" target="_blank" rel="noopener noreferrer">Act 1 quest reference</a></p>
+  </section>
+
+  <section id="combat">
+    <h2>What to press in combat</h2>
+    <ul>
+      <li><strong>Early packs:</strong> <a class="gem" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener noreferrer"><img src="./gems/Shroud.webp" width="24" height="24" alt=""> Shroud</a> into range, then <a class="gem" href="https://poe2db.tw/us/Viper_Strike" target="_blank" rel="noopener noreferrer"><img src="./gems/Viper_Strike.webp" width="24" height="24" alt=""> Viper Strike</a> from stealth. After you get <a class="gem" href="https://poe2db.tw/us/Blade_of_Night" target="_blank" rel="noopener noreferrer"><img src="./gems/Blade_of_Night.webp" width="24" height="24" alt=""> Blade of Night</a>, use it after <a class="gem" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener noreferrer"><img src="./gems/Shroud.webp" width="24" height="24" alt=""> Shroud</a> to hit packs. A kill refreshes <a class="gem" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener noreferrer"><img src="./gems/Shroud.webp" width="24" height="24" alt=""> Shroud</a> so you can move to the next pack.</li>
+      <li><strong>Early bosses:</strong> <a class="gem" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener noreferrer"><img src="./gems/Shroud.webp" width="24" height="24" alt=""> Shroud</a> away to make space, throw <a class="gem" href="https://poe2db.tw/us/Ethereal_Knives" target="_blank" rel="noopener noreferrer"><img src="./gems/Ethereal_Knives.webp" width="24" height="24" alt=""> Ethereal Knives</a> once or twice to apply Impales, then dash back in with <a class="gem" href="https://poe2db.tw/us/Viper_Strike" target="_blank" rel="noopener noreferrer"><img src="./gems/Viper_Strike.webp" width="24" height="24" alt=""> Viper Strike</a>. Keep striking while <a class="gem" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener noreferrer"><img src="./gems/Shroud.webp" width="24" height="24" alt=""> Shroud</a> recharges.</li>
+      <li><strong>Bosses after unlocking <a class="gem" href="https://poe2db.tw/us/Blade_of_Night" target="_blank" rel="noopener noreferrer"><img src="./gems/Blade_of_Night.webp" width="24" height="24" alt=""> Blade of Night</a>:</strong> Open with <a class="gem" href="https://poe2db.tw/us/Blade_of_Night" target="_blank" rel="noopener noreferrer"><img src="./gems/Blade_of_Night.webp" width="24" height="24" alt=""> Blade of Night</a>, then do the same <a class="gem" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener noreferrer"><img src="./gems/Shroud.webp" width="24" height="24" alt=""> Shroud</a> → <a class="gem" href="https://poe2db.tw/us/Ethereal_Knives" target="_blank" rel="noopener noreferrer"><img src="./gems/Ethereal_Knives.webp" width="24" height="24" alt=""> Ethereal Knives</a> → <a class="gem" href="https://poe2db.tw/us/Viper_Strike" target="_blank" rel="noopener noreferrer"><img src="./gems/Viper_Strike.webp" width="24" height="24" alt=""> Viper Strike</a> sequence.</li>
+    </ul>
+    <p>While levelling, check drops and Renly for daggers with stronger damage and boots with movement speed.</p>
+  </section>
+
+  <section id="vendor">
+    <h2>Vendor searches</h2>
+    <p>Paste into the vendor’s search box to highlight candidates. Check the equip requirements and compare the actual item before buying.</p>
+    <div class="regex-grid">
+      <article class="card">
+        <h3>Boots with movement speed</h3>
+        <p>Check in town when you’re still wearing slow boots.</p>
+        <code class="regex">"movement speed" boots</code>
+        <button type="button" class="copy">Copy boots search</button>
+        <p class="copy-status" role="status"></p>
+      </article>
+      <article class="card">
+        <h3>Daggers with damage rolls</h3>
+        <p>Find flat physical or elemental damage and increased physical damage. Compare the damage ranges and attack speed against the dagger you’d replace.</p>
+        <code class="regex">dagger "adds \d+ to \d+ (ph|co|fi|li)|increased physical damage"</code>
+        <button type="button" class="copy">Copy dagger search</button>
+        <p class="copy-status" role="status"></p>
+      </article>
+      <article class="card">
+        <h3>Life or cold resistance</h3>
+        <p>Use this when you’re dying before Geonor. Check whether the candidate improves the slot you’d replace.</p>
+        <code class="regex">"to maximum life|to cold resistance"</code>
+        <button type="button" class="copy">Copy defence search</button>
+        <p class="copy-status" role="status"></p>
+      </article>
+      <article class="card">
+        <h3>CaptainLance’s all-purpose search</h3>
+        <p>Find common equipment with flat damage, increased physical damage, movement speed, or a modifier that mentions skills.</p>
+        <code class="regex">"adds \d+ to \d+ (ph|co|fi|li)|% increased physical|ent sp|ee sk" "dagger|helmet|body armour|gloves|boots|ring|amulet"</code>
+        <button type="button" class="copy">Copy CaptainLance’s search</button>
+        <p class="copy-status" role="status"></p>
+      </article>
+    </div>
+    <p><a href="https://poe2regex.app/vendor" target="_blank" rel="noopener noreferrer">Vendor regex builder</a> · <a href="https://mobalytics.gg/poe-2/guides/regex" target="_blank" rel="noopener noreferrer">PoE 2 search syntax</a></p>
+  </section>
+  <section id="rewards">
+    <h2>Permanent reward checklist</h2>
+    <p>Tick these after claiming the reward on the Monk. Your checks stay in this browser.</p>
+    <div class="rewards card">
+      <label><input id="beira" type="checkbox"> Beira · +10% cold resistance</label>
+      <label><input id="crowbell" type="checkbox"> Crowbell · +2 weapon-set passive points</label>
+      <label><input id="freythorn" type="checkbox"> King in the Mists · +30 Spirit</label>
+      <label><input id="lute" type="checkbox"> Una’s Lute · +2 weapon-set passive points</label>
+      <label><input id="candlemass" type="checkbox"> Candlemass · +20 maximum life</label>
+    </div>
+  </section>
+  <footer>
+    <a href="https://www.youtube.com/watch?v=cNLK7pp0rLU" target="_blank" rel="noopener noreferrer">CaptainLance9’s dagger and Shade walkthrough</a> ·
+    <a href="https://pathofexile2.com/community/post/683" target="_blank" rel="noopener noreferrer">GGG’s 1.0.0 patch notes</a>
+  </footer>
+</main>
+<script>
+  const prefix = 'chayula-act1:'
+  function load(key) {
+    try { return localStorage.getItem(prefix + key) } catch { return null }
+  }
+  function save(key, value) {
+    try { localStorage.setItem(prefix + key, value) } catch {}
+  }
+
+  const themes = [...document.querySelectorAll('[data-choice]')]
+  function useTheme(name) {
+    const choice = themes.find(button => button.dataset.choice === name) ?? themes[0]
+    document.documentElement.dataset.theme = choice.dataset.choice
+    for (const button of themes) button.setAttribute('aria-pressed', String(button === choice))
+  }
+  useTheme(new URLSearchParams(location.search).get('theme') ?? load('theme'))
+  for (const button of themes) {
+    button.addEventListener('click', () => {
+      const url = new URL(location.href)
+      url.searchParams.set('theme', button.dataset.choice)
+      history.replaceState(null, '', url)
+      useTheme(button.dataset.choice)
+      save('theme', button.dataset.choice)
+    })
+  }
+
+  for (const checkbox of document.querySelectorAll('.rewards input')) {
+    checkbox.checked = load(checkbox.id) === 'true'
+    checkbox.addEventListener('change', () => save(checkbox.id, String(checkbox.checked)))
+  }
+
+  for (const button of document.querySelectorAll('.copy')) {
+    button.addEventListener('click', async () => {
+      const card = button.closest('article')
+      const code = card.querySelector('code')
+      const status = card.querySelector('[role="status"]')
+      try {
+        await navigator.clipboard.writeText(code.textContent)
+        status.textContent = 'Copied. Paste into the vendor’s search box.'
+      } catch {
+        const range = document.createRange()
+        range.selectNodeContents(code)
+        const selection = window.getSelection()
+        selection.removeAllRanges()
+        selection.addRange(range)
+        status.textContent = 'Search selected. Use your device’s Copy command.'
+      }
+    })
+  }
+</script>
+</body>
+</html>
